@@ -1,0 +1,40 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "SEC EDGAR Funding & Filings",
+      "transformation": {
+        "fields": [
+          "fileDate",
+          "form",
+          "companyName",
+          "cik",
+          "bizLocation",
+          "bizState",
+          "industryGroup",
+          "totalOfferingAmount",
+          "totalAmountSold",
+          "relatedPersons",
+          "filingIndexUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "fileDate": { "label": "Filed", "format": "text" },
+          "form": { "label": "Form", "format": "text" },
+          "companyName": { "label": "Company", "format": "text" },
+          "cik": { "label": "CIK", "format": "text" },
+          "bizLocation": { "label": "Location", "format": "text" },
+          "bizState": { "label": "State", "format": "text" },
+          "industryGroup": { "label": "Industry", "format": "text" },
+          "totalOfferingAmount": { "label": "Offering ($)", "format": "number" },
+          "totalAmountSold": { "label": "Sold ($)", "format": "number" },
+          "relatedPersons": { "label": "Executives", "format": "array" },
+          "filingIndexUrl": { "label": "SEC Filing", "format": "link" }
+        }
+      }
+    }
+  }
+}

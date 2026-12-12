@@ -1,0 +1,49 @@
+{
+  "title": "SEC EDGAR Funding & Filings Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "forms": {
+      "title": "SEC Form Types",
+      "type": "array",
+      "description": "SEC form codes to query (e.g. D, D/A for private funding rounds; 4 for insider trades; 8-K, 10-K, 10-Q).",
+      "editor": "stringList",
+      "prefill": ["D"]
+    },
+    "daysBack": {
+      "title": "Filed Within Last N Days",
+      "type": "integer",
+      "description": "Rolling date window in days (ideal for daily/weekly funding alerts).",
+      "default": 7,
+      "minimum": 1,
+      "maximum": 365
+    },
+    "query": {
+      "title": "Keyword Search (optional)",
+      "type": "string",
+      "description": "Optional SEC full-text search query (e.g. \"AI\", \"software\", \"biotech\", \"fintech\").",
+      "editor": "textfield"
+    },
+    "states": {
+      "title": "Business States Filter (optional)",
+      "type": "array",
+      "description": "Optional 2-letter US state codes (e.g. CA, NY, DE, TX). Leave empty for all states.",
+      "editor": "stringList",
+      "prefill": []
+    },
+    "enrichFormDXml": {
+      "title": "Enrich Form D Filings via Official XML",
+      "type": "boolean",
+      "description": "Fetches primary_doc.xml for Form D filings to extract industry group, total offering amount, amount sold, phone, and founders/executives.",
+      "default": true
+    },
+    "maxResults": {
+      "title": "Max Filings to Return",
+      "type": "integer",
+      "description": "Maximum number of filings to return per run.",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 500
+    }
+  }
+}

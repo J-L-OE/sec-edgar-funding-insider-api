@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "sec-edgar-funding-insider-api",
+  "title": "SEC EDGAR Funding (Form D), Insider & 8-K API",
+  "description": "Extract live US startup fundraising rounds (Form D), insider trades (Form 4), and 8-K filings directly from the official SEC EDGAR EFTS API, including Form D XML enrichment (offering size, industry, founders/officers).",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 300,
+    "memoryMbytes": 256
+  },
+  "dockerfile": "../Dockerfile"
+}

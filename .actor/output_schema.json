@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "SEC EDGAR Filings Output",
+  "properties": {
+    "filings": {
+      "type": "string",
+      "title": "SEC EDGAR Funding & Filings",
+      "description": "Normalized SEC EDGAR filings with optional Form D XML offering and executive data.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

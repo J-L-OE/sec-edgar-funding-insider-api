@@ -1,0 +1,19 @@
+{
+  "name": "sec-edgar-funding-insider-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Fast official SEC EDGAR EFTS API Actor for Form D startup funding rounds, Form 4 insider trades, and 8-K filings with XML enrichment.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node test/run-tests.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6",
+    "cheerio": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
